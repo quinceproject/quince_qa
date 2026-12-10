@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="de-DE" datatype="plaintext" original="ModulesQuinceqaAdmin">
+    <body>
+
+      <!-- Moduł -->
+      <trans-unit id="quince.qa.name">
+        <source>Quince questions</source>
+        <target>Quince: Fragen</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.description">
+        <source>Customers ask about a product, the shop answers, and the answer stays on the product page.</source>
+        <target>Kunden fragen zu einem Produkt, der Shop antwortet, und die Antwort bleibt auf der Produktseite.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.uninstall">
+        <source>Uninstall the module? All questions and answers will be removed.</source>
+        <target>Modul deinstallieren? Alle Fragen und Antworten werden gelöscht.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.nav">
+        <source>Questions</source>
+        <target>Fragen</target>
+      </trans-unit>
+
+      <!-- Kolejka: liczniki i filtry -->
+      <trans-unit id="quince.qa.count_all">
+        <source>All questions</source>
+        <target>Alle Fragen</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.status_waiting">
+        <source>Waiting for an answer</source>
+        <target>Wartet auf Antwort</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.status_answered">
+        <source>Answered</source>
+        <target>Beantwortet</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.status_rejected">
+        <source>Rejected</source>
+        <target>Abgelehnt</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.find">
+        <source>Find</source>
+        <target>Suchen</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.find_placeholder">
+        <source>Question, customer or product</source>
+        <target>Frage, Kunde oder Produkt</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.status_all">
+        <source>All</source>
+        <target>Alle</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.filter">
+        <source>Filter</source>
+        <target>Filtern</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.clear">
+        <source>Clear</source>
+        <target>Zurücksetzen</target>
+      </trans-unit>
+
+      <!-- Kolejka: tabela -->
+      <trans-unit id="quince.qa.queue_desc">
+        <source>A question shows up on the product page only once you answer it. Until then the customer sees nothing.</source>
+        <target>Eine Frage erscheint erst auf der Produktseite, wenn Sie sie beantworten. Bis dahin sieht der Kunde nichts.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.empty">
+        <source>No questions here yet.</source>
+        <target>Hier gibt es noch keine Fragen.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.col_question">
+        <source>Question</source>
+        <target>Frage</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.col_product">
+        <source>Product</source>
+        <target>Produkt</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.col_asked">
+        <source>Asked</source>
+        <target>Gestellt</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.edit_answer">
+        <source>Edit answer</source>
+        <target>Antwort bearbeiten</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.answer">
+        <source>Answer</source>
+        <target>Antworten</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.your_answer">
+        <source>Your answer</source>
+        <target>Ihre Antwort</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.publish_hint">
+        <source>Publishing the answer puts the question and the answer on the product page.</source>
+        <target>Mit der Veröffentlichung der Antwort erscheinen Frage und Antwort auf der Produktseite.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.publish">
+        <source>Publish the answer</source>
+        <target>Antwort veröffentlichen</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.reject">
+        <source>Reject</source>
+        <target>Ablehnen</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.back_to_queue">
+        <source>Back to the queue</source>
+        <target>Zurück in die Warteschlange</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.delete">
+        <source>Delete</source>
+        <target>Löschen</target>
+      </trans-unit>
+
+      <!-- Ustawienia -->
+      <trans-unit id="quince.qa.save">
+        <source>Save changes</source>
+        <target>Änderungen speichern</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.who">
+        <source>Who can ask</source>
+        <target>Wer fragen darf</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.who_desc">
+        <source>A question from a guest arrives with an address nobody confirmed, so it is off by default.</source>
+        <target>Eine Frage von einem Gast kommt mit einer Adresse, die niemand bestätigt hat, daher ist dies standardmäßig ausgeschaltet.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.guests">
+        <source>Questions from visitors without an account</source>
+        <target>Fragen von Besuchern ohne Kundenkonto</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.moderate">
+        <source>Read the question before answering it</source>
+        <target>Frage vor dem Beantworten lesen</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.moderate_hint">
+        <source>Off means a question goes straight to the answered queue. It still needs an answer to show up on the product page.</source>
+        <target>Ausgeschaltet bedeutet, dass eine Frage direkt in die Warteschlange „Beantwortet“ geht. Sie braucht trotzdem eine Antwort, um auf der Produktseite zu erscheinen.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.per_page">
+        <source>Questions per batch</source>
+        <target>Fragen pro Ladevorgang</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.per_page_hint">
+        <source>How many the product page shows before the button that loads more.</source>
+        <target>Wie viele Fragen die Produktseite vor der Schaltfläche anzeigt, die weitere lädt.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.notifications">
+        <source>Notifications</source>
+        <target>Benachrichtigungen</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.notifications_desc">
+        <source>Mail is the second road. The question always lands in the queue above, whatever is set here.</source>
+        <target>E-Mail ist der zweite Weg. Die Frage landet immer in der Warteschlange oben, unabhängig davon, was Sie hier einstellen.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.notify_shop">
+        <source>Tell the shop about a new question</source>
+        <target>Shop über eine neue Frage benachrichtigen</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.notify_customer">
+        <source>Tell the customer about the answer</source>
+        <target>Kunden über die Antwort benachrichtigen</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.copies">
+        <source>Copies go to</source>
+        <target>Kopien gehen an</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.no_contacts">
+        <source>No contacts in Shop → Contacts yet.</source>
+        <target>Noch keine Kontakte unter Shop-Parameter → Kontakt.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.signature">
+        <source>Answers are signed</source>
+        <target>Unterschrift unter Antworten</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.signature_hint">
+        <source>Stands under every answer on the product page. Empty means the shop name.</source>
+        <target>Steht unter jeder Antwort auf der Produktseite. Leer bedeutet den Shopnamen.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.wording">
+        <source>Wording</source>
+        <target>Texte</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.wording_desc">
+        <source>What the customer reads on the product page and in the email.</source>
+        <target>Was der Kunde auf der Produktseite und in der E-Mail liest.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.form_intro">
+        <source>Above the question form</source>
+        <target>Über dem Frageformular</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.form_intro_hint">
+        <source>One sentence in the drawer, before the field. Empty shows nothing.</source>
+        <target>Ein Satz im Seitenpanel, vor dem Feld. Leer zeigt nichts an.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.mail_subject">
+        <source>Email subject</source>
+        <target>E-Mail-Betreff</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.mail_subject_hint">
+        <source>What the customer sees in the inbox when the answer arrives. You can put {shop_name} in it. Empty means no email goes out.</source>
+        <target>Was der Kunde im Posteingang sieht, wenn die Antwort eintrifft. Sie können darin {shop_name} verwenden. Leer bedeutet, dass keine E-Mail versendet wird.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.mail_intro">
+        <source>Email message</source>
+        <target>E-Mail-Text</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.mail_intro_hint">
+        <source>The sentence before the question and the answer in that email.</source>
+        <target>Der Satz vor Frage und Antwort in dieser E-Mail.</target>
+      </trans-unit>
+
+      <!-- Komunikaty -->
+      <trans-unit id="quince.qa.csrf">
+        <source>Invalid security token, please try again.</source>
+        <target>Ungültiges Sicherheitstoken, bitte versuchen Sie es erneut.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.answer_required">
+        <source>Write an answer before publishing it.</source>
+        <target>Schreiben Sie eine Antwort, bevor Sie sie veröffentlichen.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.published">
+        <source>The answer is published on the product page.</source>
+        <target>Die Antwort ist auf der Produktseite veröffentlicht.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.deleted">
+        <source>The question is deleted.</source>
+        <target>Die Frage wurde gelöscht.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.saved">
+        <source>Settings saved.</source>
+        <target>Einstellungen gespeichert.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

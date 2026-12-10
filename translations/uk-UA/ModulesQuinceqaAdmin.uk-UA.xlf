@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="uk-UA" datatype="plaintext" original="ModulesQuinceqaAdmin">
+    <body>
+
+      <!-- Moduł -->
+      <trans-unit id="quince.qa.name">
+        <source>Quince questions</source>
+        <target>Quince: запитання</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.description">
+        <source>Customers ask about a product, the shop answers, and the answer stays on the product page.</source>
+        <target>Клієнти запитують про товар, магазин відповідає, а відповідь залишається на сторінці товару.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.uninstall">
+        <source>Uninstall the module? All questions and answers will be removed.</source>
+        <target>Видалити модуль? Усі запитання та відповіді буде видалено.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.nav">
+        <source>Questions</source>
+        <target>Запитання</target>
+      </trans-unit>
+
+      <!-- Kolejka: liczniki i filtry -->
+      <trans-unit id="quince.qa.count_all">
+        <source>All questions</source>
+        <target>Усі запитання</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.status_waiting">
+        <source>Waiting for an answer</source>
+        <target>Очікує на відповідь</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.status_answered">
+        <source>Answered</source>
+        <target>З відповіддю</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.status_rejected">
+        <source>Rejected</source>
+        <target>Відхилені</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.find">
+        <source>Find</source>
+        <target>Знайти</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.find_placeholder">
+        <source>Question, customer or product</source>
+        <target>Запитання, клієнт або товар</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.status_all">
+        <source>All</source>
+        <target>Усі</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.filter">
+        <source>Filter</source>
+        <target>Фільтрувати</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.clear">
+        <source>Clear</source>
+        <target>Очистити</target>
+      </trans-unit>
+
+      <!-- Kolejka: tabela -->
+      <trans-unit id="quince.qa.queue_desc">
+        <source>A question shows up on the product page only once you answer it. Until then the customer sees nothing.</source>
+        <target>Запитання з'являється на сторінці товару лише тоді, коли ви на нього відповісте. Доти клієнт нічого не бачить.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.empty">
+        <source>No questions here yet.</source>
+        <target>Тут ще немає запитань.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.col_question">
+        <source>Question</source>
+        <target>Запитання</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.col_product">
+        <source>Product</source>
+        <target>Товар</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.col_asked">
+        <source>Asked</source>
+        <target>Поставлено</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.edit_answer">
+        <source>Edit answer</source>
+        <target>Редагувати відповідь</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.answer">
+        <source>Answer</source>
+        <target>Відповісти</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.your_answer">
+        <source>Your answer</source>
+        <target>Ваша відповідь</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.publish_hint">
+        <source>Publishing the answer puts the question and the answer on the product page.</source>
+        <target>Публікація відповіді розміщує запитання та відповідь на сторінці товару.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.publish">
+        <source>Publish the answer</source>
+        <target>Опублікувати відповідь</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.reject">
+        <source>Reject</source>
+        <target>Відхилити</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.back_to_queue">
+        <source>Back to the queue</source>
+        <target>Повернути в чергу</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.delete">
+        <source>Delete</source>
+        <target>Видалити</target>
+      </trans-unit>
+
+      <!-- Ustawienia -->
+      <trans-unit id="quince.qa.save">
+        <source>Save changes</source>
+        <target>Зберегти зміни</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.who">
+        <source>Who can ask</source>
+        <target>Хто може запитувати</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.who_desc">
+        <source>A question from a guest arrives with an address nobody confirmed, so it is off by default.</source>
+        <target>Запитання від гостя надходить з адресою, яку ніхто не підтвердив, тому за замовчуванням це вимкнено.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.guests">
+        <source>Questions from visitors without an account</source>
+        <target>Запитання від відвідувачів без облікового запису</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.moderate">
+        <source>Read the question before answering it</source>
+        <target>Читати запитання перед відповіддю</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.moderate_hint">
+        <source>Off means a question goes straight to the answered queue. It still needs an answer to show up on the product page.</source>
+        <target>Вимкнено означає, що запитання одразу потрапляє в чергу з відповіддю. Воно все одно потребує відповіді, щоб з'явитися на сторінці товару.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.per_page">
+        <source>Questions per batch</source>
+        <target>Запитань за раз</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.per_page_hint">
+        <source>How many the product page shows before the button that loads more.</source>
+        <target>Скільки запитань сторінка товару показує перед кнопкою, яка завантажує наступні.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.notifications">
+        <source>Notifications</source>
+        <target>Сповіщення</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.notifications_desc">
+        <source>Mail is the second road. The question always lands in the queue above, whatever is set here.</source>
+        <target>E-mail — це другий канал. Запитання завжди потрапляє в чергу вище, незалежно від того, що тут налаштовано.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.notify_shop">
+        <source>Tell the shop about a new question</source>
+        <target>Повідомляти магазин про нове запитання</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.notify_customer">
+        <source>Tell the customer about the answer</source>
+        <target>Повідомляти клієнта про відповідь</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.copies">
+        <source>Copies go to</source>
+        <target>Копії надходять на</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.no_contacts">
+        <source>No contacts in Shop → Contacts yet.</source>
+        <target>У розділі Магазин → Контакти ще немає контактів.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.signature">
+        <source>Answers are signed</source>
+        <target>Підпис під відповідями</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.signature_hint">
+        <source>Stands under every answer on the product page. Empty means the shop name.</source>
+        <target>Розташований під кожною відповіддю на сторінці товару. Порожнє поле означає назву магазину.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.wording">
+        <source>Wording</source>
+        <target>Тексти</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.wording_desc">
+        <source>What the customer reads on the product page and in the email.</source>
+        <target>Що клієнт читає на сторінці товару та в листі e-mail.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.form_intro">
+        <source>Above the question form</source>
+        <target>Над формою запитання</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.form_intro_hint">
+        <source>One sentence in the drawer, before the field. Empty shows nothing.</source>
+        <target>Одне речення в бічній панелі, перед полем. Порожнє поле нічого не показує.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.mail_subject">
+        <source>Email subject</source>
+        <target>Тема листа e-mail</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.mail_subject_hint">
+        <source>What the customer sees in the inbox when the answer arrives. You can put {shop_name} in it. Empty means no email goes out.</source>
+        <target>Що клієнт бачить у поштовій скриньці, коли надходить відповідь. Ви можете використати в ній {shop_name}. Порожнє поле означає, що лист не надсилається.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.mail_intro">
+        <source>Email message</source>
+        <target>Текст листа e-mail</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.mail_intro_hint">
+        <source>The sentence before the question and the answer in that email.</source>
+        <target>Речення перед запитанням і відповіддю в цьому листі.</target>
+      </trans-unit>
+
+      <!-- Komunikaty -->
+      <trans-unit id="quince.qa.csrf">
+        <source>Invalid security token, please try again.</source>
+        <target>Недійсний токен безпеки, спробуйте ще раз.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.answer_required">
+        <source>Write an answer before publishing it.</source>
+        <target>Напишіть відповідь перед публікацією.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.published">
+        <source>The answer is published on the product page.</source>
+        <target>Відповідь опубліковано на сторінці товару.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.deleted">
+        <source>The question is deleted.</source>
+        <target>Запитання видалено.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.saved">
+        <source>Settings saved.</source>
+        <target>Налаштування збережено.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

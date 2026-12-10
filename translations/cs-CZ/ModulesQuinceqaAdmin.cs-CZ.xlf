@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="cs-CZ" datatype="plaintext" original="ModulesQuinceqaAdmin">
+    <body>
+
+      <!-- Moduł -->
+      <trans-unit id="quince.qa.name">
+        <source>Quince questions</source>
+        <target>Quince: dotazy</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.description">
+        <source>Customers ask about a product, the shop answers, and the answer stays on the product page.</source>
+        <target>Zákazníci se ptají na produkt, obchod odpovídá a odpověď zůstává na stránce produktu.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.uninstall">
+        <source>Uninstall the module? All questions and answers will be removed.</source>
+        <target>Odinstalovat modul? Všechny dotazy a odpovědi budou odstraněny.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.nav">
+        <source>Questions</source>
+        <target>Dotazy</target>
+      </trans-unit>
+
+      <!-- Kolejka: liczniki i filtry -->
+      <trans-unit id="quince.qa.count_all">
+        <source>All questions</source>
+        <target>Všechny dotazy</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.status_waiting">
+        <source>Waiting for an answer</source>
+        <target>Čeká na odpověď</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.status_answered">
+        <source>Answered</source>
+        <target>Zodpovězeno</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.status_rejected">
+        <source>Rejected</source>
+        <target>Zamítnuto</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.find">
+        <source>Find</source>
+        <target>Hledat</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.find_placeholder">
+        <source>Question, customer or product</source>
+        <target>Dotaz, zákazník nebo produkt</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.status_all">
+        <source>All</source>
+        <target>Vše</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.filter">
+        <source>Filter</source>
+        <target>Filtrovat</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.clear">
+        <source>Clear</source>
+        <target>Vymazat</target>
+      </trans-unit>
+
+      <!-- Kolejka: tabela -->
+      <trans-unit id="quince.qa.queue_desc">
+        <source>A question shows up on the product page only once you answer it. Until then the customer sees nothing.</source>
+        <target>Dotaz se na stránce produktu objeví, až když na něj odpovíte. Do té doby zákazník nic nevidí.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.empty">
+        <source>No questions here yet.</source>
+        <target>Zatím tu nejsou žádné dotazy.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.col_question">
+        <source>Question</source>
+        <target>Dotaz</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.col_product">
+        <source>Product</source>
+        <target>Produkt</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.col_asked">
+        <source>Asked</source>
+        <target>Položen</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.edit_answer">
+        <source>Edit answer</source>
+        <target>Upravit odpověď</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.answer">
+        <source>Answer</source>
+        <target>Odpovědět</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.your_answer">
+        <source>Your answer</source>
+        <target>Vaše odpověď</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.publish_hint">
+        <source>Publishing the answer puts the question and the answer on the product page.</source>
+        <target>Zveřejněním odpovědi se dotaz i odpověď zobrazí na stránce produktu.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.publish">
+        <source>Publish the answer</source>
+        <target>Zveřejnit odpověď</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.reject">
+        <source>Reject</source>
+        <target>Zamítnout</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.back_to_queue">
+        <source>Back to the queue</source>
+        <target>Zpět do fronty</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.delete">
+        <source>Delete</source>
+        <target>Smazat</target>
+      </trans-unit>
+
+      <!-- Ustawienia -->
+      <trans-unit id="quince.qa.save">
+        <source>Save changes</source>
+        <target>Uložit změny</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.who">
+        <source>Who can ask</source>
+        <target>Kdo se může ptát</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.who_desc">
+        <source>A question from a guest arrives with an address nobody confirmed, so it is off by default.</source>
+        <target>Dotaz od hosta přichází s adresou, kterou nikdo nepotvrdil, proto je ve výchozím stavu vypnutý.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.guests">
+        <source>Questions from visitors without an account</source>
+        <target>Dotazy od návštěvníků bez účtu</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.moderate">
+        <source>Read the question before answering it</source>
+        <target>Přečíst dotaz před odpovědí</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.moderate_hint">
+        <source>Off means a question goes straight to the answered queue. It still needs an answer to show up on the product page.</source>
+        <target>Vypnuto znamená, že dotaz jde rovnou do fronty zodpovězených. Aby se objevil na stránce produktu, stále potřebuje odpověď.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.per_page">
+        <source>Questions per batch</source>
+        <target>Dotazů na dávku</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.per_page_hint">
+        <source>How many the product page shows before the button that loads more.</source>
+        <target>Kolik jich stránka produktu zobrazí před tlačítkem, které načte další.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.notifications">
+        <source>Notifications</source>
+        <target>Oznámení</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.notifications_desc">
+        <source>Mail is the second road. The question always lands in the queue above, whatever is set here.</source>
+        <target>E-mail je druhá cesta. Dotaz vždy dorazí do fronty výše, ať je zde nastaveno cokoli.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.notify_shop">
+        <source>Tell the shop about a new question</source>
+        <target>Upozornit obchod na nový dotaz</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.notify_customer">
+        <source>Tell the customer about the answer</source>
+        <target>Upozornit zákazníka na odpověď</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.copies">
+        <source>Copies go to</source>
+        <target>Kopie chodí na</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.no_contacts">
+        <source>No contacts in Shop → Contacts yet.</source>
+        <target>V Nastavení obchodu → Kontakty zatím nejsou žádné kontakty.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.signature">
+        <source>Answers are signed</source>
+        <target>Podpis odpovědí</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.signature_hint">
+        <source>Stands under every answer on the product page. Empty means the shop name.</source>
+        <target>Stojí pod každou odpovědí na stránce produktu. Prázdné znamená název obchodu.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.wording">
+        <source>Wording</source>
+        <target>Znění</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.wording_desc">
+        <source>What the customer reads on the product page and in the email.</source>
+        <target>Co zákazník čte na stránce produktu a v e-mailu.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.form_intro">
+        <source>Above the question form</source>
+        <target>Nad formulářem dotazu</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.form_intro_hint">
+        <source>One sentence in the drawer, before the field. Empty shows nothing.</source>
+        <target>Jedna věta v panelu, před polem. Prázdné nezobrazí nic.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.mail_subject">
+        <source>Email subject</source>
+        <target>Předmět e-mailu</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.mail_subject_hint">
+        <source>What the customer sees in the inbox when the answer arrives. You can put {shop_name} in it. Empty means no email goes out.</source>
+        <target>Co zákazník uvidí ve schránce, když dorazí odpověď. Můžete v něm použít {shop_name}. Prázdné znamená, že se žádný e-mail neodešle.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.mail_intro">
+        <source>Email message</source>
+        <target>Text e-mailu</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.mail_intro_hint">
+        <source>The sentence before the question and the answer in that email.</source>
+        <target>Věta před dotazem a odpovědí v tomto e-mailu.</target>
+      </trans-unit>
+
+      <!-- Komunikaty -->
+      <trans-unit id="quince.qa.csrf">
+        <source>Invalid security token, please try again.</source>
+        <target>Neplatný bezpečnostní token, zkuste to prosím znovu.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.answer_required">
+        <source>Write an answer before publishing it.</source>
+        <target>Před zveřejněním napište odpověď.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.published">
+        <source>The answer is published on the product page.</source>
+        <target>Odpověď je zveřejněna na stránce produktu.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.deleted">
+        <source>The question is deleted.</source>
+        <target>Dotaz byl smazán.</target>
+      </trans-unit>
+      <trans-unit id="quince.qa.saved">
+        <source>Settings saved.</source>
+        <target>Nastavení uloženo.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>
