@@ -48,7 +48,7 @@ abstract class QaBaseController extends QuinceController
     protected function chrome(string $route): array
     {
         return [
-            'layoutTitle' => 'Questions',
+            'layoutTitle' => $this->trans('Questions', self::DOMENA),
             'layoutTitleDomain' => self::DOMENA,
             'quinceTabs' => $this->tabs(),
             'quinceTabsDomain' => self::DOMENA,

@@ -237,6 +237,12 @@
         <target>Impostazioni salvate.</target>
       </trans-unit>
 
+      <!-- Zakładka panelu modułu (pasek zakładek nad treścią) -->
+      <trans-unit id="quince.qa.tab_settings">
+        <source>Settings</source>
+        <target>Impostazioni</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>
